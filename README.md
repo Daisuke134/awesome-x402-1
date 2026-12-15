@@ -42,6 +42,7 @@ x402 is an open protocol that uses HTTP status code 402 (Payment Required) to en
 - [x402 Spec](https://x402.org) — Official protocol specification
 - [Coinbase Blog: x402](https://www.coinbase.com/blog) — Announcements and tutorials
 - [HTTP 402 RFC Draft](https://datatracker.ietf.org/doc/draft-ietf-httpbis-402-payment/) — IETF draft
+- [x402 conformance check](https://github.com/oleenwang/x402-conformance) — GitHub Action and zero-dependency CLI that run 14 x402 v2 conformance checks on the 402 challenge (EIP-712 `extra` per accept, atomic pricing, CAIP-2 network ids, body/header agreement) and emit SARIF 2.1.0 for GitHub Code Scanning.
 
 ## How to List Your Service
 
